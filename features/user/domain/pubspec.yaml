@@ -1,0 +1,28 @@
+name: reserve_go
+description: A Flutter app for reservation and order management using Clean Architecture.
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ✅ Functional programming utilities
+  dartz: ^0.10.1
+
+  # ✅ Value equality for entities and failures
+  equatable: ^2.0.5
+
+  # Add Firebase later when implementing the data layer
+  # firebase_auth: ^5.1.0
+  # cloud_firestore: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
